@@ -1,0 +1,37 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Tests et développement
+tests/
+training/
+requirements-dev.txt
+
+# Documentation
+README.md
+
+# Données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Fichiers système
+.DS_Store

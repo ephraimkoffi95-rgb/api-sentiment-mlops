@@ -5,3 +5,25 @@ venv/
 .pytest_cache/
 .ruff_cache/
 *.db
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Bases de donnees locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+# Copie locale du depot initial
+/tp-cloud-sentiment/
+
